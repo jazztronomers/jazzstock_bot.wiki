@@ -10,9 +10,7 @@ jazztronomers@gmail.com으로 자유형식으로 작성하여 보내주시면 SE
 https://dev.mysql.com/downloads/workbench/
 
  
-## DB접속
-
-
+작성중........
  
 
  
